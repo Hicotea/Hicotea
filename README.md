@@ -15,7 +15,7 @@ Tecnólogo en Análisis y Desarrollo de Software (SENA) ubicado en Medellín, Co
 
 ### Proyectos destacados
 
-- **Gestión de Entregas TI**  
+- **Gestión de Entregas TIC**  
   Aplicación web empresarial (*Power Apps Code App* con React, TypeScript, Vite y Tailwind CSS sobre SharePoint Online) diseñada para centralizar entregas de equipos, control de inventario y periféricos, acceso por roles y generación local de actas en PDF (`pdf-lib`).
 
 - **Mesa de Ayuda TIC**  
